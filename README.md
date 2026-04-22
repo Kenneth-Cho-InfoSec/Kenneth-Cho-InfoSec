@@ -1,5 +1,9 @@
 # Kenneth Cho
 
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Kenneth--Cho--InfoSec-black)](https://github.com/Kenneth-Cho-InfoSec)
+![Focus](https://img.shields.io/badge/focus-Android%20security-blue)
+![Specialty](https://img.shields.io/badge/specialty-IoT%20reverse%20engineering-informational)
+
 Android security engineer focused on mobile privacy, IoT reverse engineering,
 and local-first defensive tooling.
 
@@ -31,6 +35,7 @@ backed by reverse-engineering analysis and network-risk review.
 - Focus: IoT companion app privacy, Android reverse engineering, local networking
 - Stack: Java, Android SDK, JADX, Frida, Wireshark
 - Repo: [Kenneth-Cho-InfoSec/SecureeEar](https://github.com/Kenneth-Cho-InfoSec/SecureeEar)
+- Write-up: [SecureeEar security analysis](https://github.com/Kenneth-Cho-InfoSec/SecureeEar/blob/main/docs/security-analysis.md)
 
 ## Technical Focus
 
@@ -45,3 +50,13 @@ backed by reverse-engineering analysis and network-risk review.
 This profile is intentionally focused on practical security engineering:
 shipping Android apps, reducing privacy exposure, documenting technical tradeoffs,
 and turning reverse-engineering findings into cleaner implementations.
+
+## External Profile Copy
+
+Short bio:
+
+> Android security engineer focused on mobile privacy, IoT reverse engineering, and local-first defensive tooling.
+
+Featured project summary:
+
+> Flagship projects: Haven, an Android Work Profile isolation app; Open100x, a local-first Android camera app; and SecureeEar, a privacy-focused reconstruction of a UseeEar-compatible Wi-Fi camera app backed by reverse-engineering analysis.
